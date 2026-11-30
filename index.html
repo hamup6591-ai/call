@@ -518,7 +518,7 @@ img{max-width:100%;display:block}
       <span></span>
     </button>
     <div class="logo">CALL ME PHONES <span class="logo-llc">L.L.C</span></div>
-    <button class="lang-btn" id="langBtn">EN</button>
+    <a href="index-en.html" class="lang-btn">EN</a>
   </div>
 </header>
 
@@ -828,15 +828,6 @@ img{max-width:100%;display:block}
     });
   });
 
-  // Language toggle
-  var langBtn = document.getElementById('langBtn');
-  var isAr = true;
-  langBtn.addEventListener('click', function(){
-    isAr = !isAr;
-    langBtn.textContent = isAr ? 'EN' : 'عربي';
-    document.documentElement.dir = isAr ? 'rtl' : 'ltr';
-    document.documentElement.lang = isAr ? 'ar' : 'en';
-  });
 })();
 </script>
 
